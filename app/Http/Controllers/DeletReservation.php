@@ -43,7 +43,6 @@ class DeletReservation extends Controller
     ]);
 
 
-
     }
 
     /**
